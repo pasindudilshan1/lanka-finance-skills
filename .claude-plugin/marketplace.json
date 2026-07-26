@@ -2,8 +2,8 @@
   "name": "lanka-finance-skills",
   "description": "Agent Skills for Sri Lankan financial analysis: CSE market data, CBSL indicators, tax tooling, regulatory monitoring, finance media readers, and generative finance UI.",
   "owner": {
-    "name": "<github-org>",
-    "url": "https://github.com/<github-org>/lanka-finance-skills"
+    "name": "pasindudilshan1",
+    "url": "https://github.com/pasindudilshan1/lanka-finance-skills"
   },
   "plugins": [
     {
