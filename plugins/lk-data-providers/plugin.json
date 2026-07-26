@@ -1,0 +1,5 @@
+{
+  "name": "lk-data-providers",
+  "description": "Raw Sri Lankan finance data providers for CSE, CBSL, EPF/ETF, and remittance data.",
+  "version": "0.1.0"
+}

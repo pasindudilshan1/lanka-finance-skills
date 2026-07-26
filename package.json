@@ -1,0 +1,22 @@
+{
+  "name": "lanka-finance-skills",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Agent Skills for Sri Lankan financial analysis, CSE market data, CBSL indicators, tax tooling, regulatory monitoring, and finance media readers.",
+  "type": "module",
+  "scripts": {
+    "smoke": "node scripts/smoke.mjs",
+    "smoke:cse": "node scripts/smoke.mjs cse LOLC.N0000",
+    "smoke:tax": "node scripts/tax-rates.mjs verify"
+  },
+  "keywords": [
+    "agent-skills",
+    "claude-code",
+    "sri-lanka",
+    "finance",
+    "cse",
+    "cbsl",
+    "tax"
+  ],
+  "license": "MIT"
+}

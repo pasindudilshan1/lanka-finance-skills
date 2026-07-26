@@ -1,0 +1,20 @@
+{
+  "name": "lanka-finance-skills",
+  "description": "Sri Lankan finance skills for CSE market analysis, CBSL data, tax calculations, regulatory intelligence, local finance media readers, and generative finance UI widgets.",
+  "version": "0.1.0",
+  "author": {
+    "name": "lanka-finance-skills contributors"
+  },
+  "homepage": "https://github.com/<github-org>/lanka-finance-skills",
+  "repository": "https://github.com/<github-org>/lanka-finance-skills",
+  "license": "MIT",
+  "keywords": [
+    "sri-lanka",
+    "finance",
+    "cse",
+    "cbsl",
+    "stocks",
+    "tax",
+    "agent-skills"
+  ]
+}

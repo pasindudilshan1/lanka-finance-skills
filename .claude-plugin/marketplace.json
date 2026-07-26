@@ -1,0 +1,45 @@
+{
+  "name": "lanka-finance-skills",
+  "description": "Agent Skills for Sri Lankan financial analysis: CSE market data, CBSL indicators, tax tooling, regulatory monitoring, finance media readers, and generative finance UI.",
+  "owner": {
+    "name": "<github-org>",
+    "url": "https://github.com/<github-org>/lanka-finance-skills"
+  },
+  "plugins": [
+    {
+      "name": "lk-data-providers",
+      "source": "./plugins/lk-data-providers",
+      "description": "Shared raw data clients for CSE, CBSL, EPF/ETF, and remittance data."
+    },
+    {
+      "name": "lk-market-analysis",
+      "source": "./plugins/lk-market-analysis",
+      "description": "CSE company snapshots, market summaries, top movers, sector analysis, valuation, IPO tracking, unit trusts, and treasury yield curves."
+    },
+    {
+      "name": "lk-tax-tools",
+      "source": "./plugins/lk-tax-tools",
+      "description": "APIT/PAYE, corporate tax, VAT, and WHT calculators with mandatory rate verification."
+    },
+    {
+      "name": "lk-regulatory-intel",
+      "source": "./plugins/lk-regulatory-intel",
+      "description": "SEC circulars, CBSL directions, and CSE listing disclosures."
+    },
+    {
+      "name": "lk-social-readers",
+      "source": "./plugins/lk-social-readers",
+      "description": "Read-only Lanka Business Online, Daily FT, EconomyNext, and Advocata readers."
+    },
+    {
+      "name": "lk-ui-tools",
+      "source": "./plugins/lk-ui-tools",
+      "description": "Generative UI widgets for charts, heatmaps, yield curves, and market tables."
+    },
+    {
+      "name": "lk-skill-creator",
+      "source": "./plugins/lk-skill-creator",
+      "description": "Quality rubric and authoring workflow for new Sri Lankan finance skills."
+    }
+  ]
+}

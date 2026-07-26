@@ -1,0 +1,6 @@
+# Normalize line endings to LF for all text so the repo is stable across OSes.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
